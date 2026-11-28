@@ -1,0 +1,335 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="EduLearn is an educational platform to explore courses and develop new skills.">
+
+    <title>EduLearn | Learn Today, Lead Tomorrow</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-graduation-cap"></i>
+                Edu<span>Learn</span>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+
+                <button class="theme-toggle" id="themeToggle" aria-label="Switch color theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+
+                <a href="courses.html" class="btn btn-primary">
+                    Get Started
+                </a>
+
+                <button class="menu-toggle" id="menuToggle"
+                        aria-label="Toggle navigation"
+                        aria-controls="navLinks"
+                        aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+            </div>
+
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    
+<main>
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="container hero-container">
+
+            <div class="hero-content">
+
+                <span class="hero-badge">
+                    <i class="fa-solid fa-rocket"></i>
+                    Your Future Starts Here
+                </span>
+
+                <h1>
+                    Learn Today.
+                    <span>Lead Tomorrow.</span>
+                </h1>
+
+                <p>
+                    Discover new skills, explore engaging courses,
+                    and unlock your potential with EduLearn.
+                    Start your learning journey at your own pace.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="courses.html" class="btn btn-primary">
+                        Explore Courses
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                    <a href="about.html" class="btn btn-outline">
+                        Learn More
+                    </a>
+
+                </div>
+
+                <div class="hero-benefits">
+
+                    <span>
+                        <i class="fa-solid fa-circle-check"></i>
+                        Self-paced learning
+                    </span>
+
+                    <span>
+                        <i class="fa-solid fa-circle-check"></i>
+                        Beginner friendly
+                    </span>
+
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+
+                <img src="assets/images/hero.jpg"
+                     alt="Student learning online using a laptop">
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="stats-section">
+
+    <div class="container stats-grid">
+
+        <div class="stat-item">
+            <i class="fa-solid fa-book-open"></i>
+            <h2 id="totalCourses">0</h2>
+            <p>Courses</p>
+        </div>
+
+        <div class="stat-item">
+            <i class="fa-solid fa-layer-group"></i>
+            <h2 id="totalCategories">0</h2>
+            <p>Categories</p>
+        </div>
+
+        <div class="stat-item">
+            <i class="fa-solid fa-clock"></i>
+            <h2>24/7</h2>
+            <p>Learning Access</p>
+        </div>
+
+        <div class="stat-item">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <h2>100%</h2>
+            <p>Self-paced Learning</p>
+        </div>
+
+    </div>
+
+    </section>
+
+<!-- Featured Courses Section -->
+    <section class="featured-courses section-padding">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="section-label">
+                Explore Our Courses
+            </span>
+
+            <h2>Featured Courses</h2>
+
+            <p>
+                Discover popular courses designed to help
+                you build in-demand skills.
+            </p>
+
+        </div>
+
+        <div class="courses-grid" id="featuredCoursesGrid">
+
+    <!-- Featured courses generated by JavaScript -->
+
+        </div>
+
+        <div class="section-action">
+
+            <a href="courses.html" class="btn btn-outline">
+                View All Courses
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+    </section>
+
+
+<!-- Why Choose EduLearn Section -->
+    <section class="why-choose section-padding">
+
+     <div class="container">
+
+        <div class="section-heading">
+
+            <span class="section-label">
+                Why EduLearn
+            </span>
+
+            <h2>Why Choose EduLearn?</h2>
+
+            <p>
+                Everything you need to start your learning
+                journey and build valuable skills.
+            </p>
+
+        </div>
+
+        <div class="features-grid">
+
+            <article class="feature-card">
+
+                <div class="feature-icon">
+                    <i class="fa-solid fa-book-open"></i>
+                </div>
+
+                <h3>Quality Learning</h3>
+
+                <p>
+                    Explore structured courses designed
+                    to help you develop practical skills.
+                </p>
+
+            </article>
+
+            <article class="feature-card">
+
+                <div class="feature-icon">
+                    <i class="fa-solid fa-clock"></i>
+                </div>
+
+                <h3>Learn at Your Pace</h3>
+
+                <p>
+                    Study anytime, anywhere, and complete
+                    courses according to your own schedule.
+                </p>
+
+            </article>
+
+            <article class="feature-card">
+
+                <div class="feature-icon">
+                    <i class="fa-solid fa-chart-line"></i>
+                </div>
+
+                <h3>Track Your Progress</h3>
+
+                <p>
+                    Monitor your enrolled courses and
+                    learning progress using your dashboard.
+                </p>
+
+            </article>
+
+            <article class="feature-card">
+
+                <div class="feature-icon">
+                    <i class="fa-solid fa-mobile-screen-button"></i>
+                </div>
+
+                <h3>Learn on Any Device</h3>
+
+                <p>
+                    Enjoy a responsive learning experience
+                    on desktop, tablet and mobile devices.
+                </p>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Call to Action Section -->
+<section class="cta-section section-padding">
+
+    <div class="container">
+
+        <div class="cta-box">
+
+            <i class="fa-solid fa-graduation-cap cta-icon"></i>
+
+            <h2>
+                Ready to Start Your Learning Journey?
+            </h2>
+
+            <p>
+                Take the first step towards building new
+                skills and achieving your goals.
+            </p>
+
+            <a href="courses.html" class="btn btn-white">
+                Explore Free Courses
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- Footer Section -->
+<div id="footerContainer"></div>
+
+    <!-- JavaScript -->
+    <script src="js/courses-data.js"></script>
+    <script src="js/components.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/home.js"></script>
+
+</body>
+</html>

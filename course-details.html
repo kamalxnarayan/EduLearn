@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Explore course details, curriculum and enroll in free courses on EduLearn.">
+
+    <title>Course Details | EduLearn</title>
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Custom CSS -->
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+
+    <header class="header">
+
+        <nav class="navbar container">
+
+            <a href="index.html" class="logo">
+
+                <i class="fa-solid fa-graduation-cap"></i>
+
+                Edu<span>Learn</span>
+
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+
+                <li>
+                    <a href="courses.html" class="active">
+                        Courses
+                    </a>
+                </li>
+
+                <li>
+                    <a href="dashboard.html">Dashboard</a>
+                </li>
+
+                <li>
+                    <a href="about.html">About</a>
+                </li>
+
+                <li>
+                    <a href="contact.html">Contact</a>
+                </li>
+
+            </ul>
+
+            <div class="nav-actions">
+
+                <button type="button"
+                        class="theme-toggle"
+                        id="themeToggle"
+                        aria-label="Toggle dark mode">
+
+                    <i class="fa-solid fa-moon"></i>
+
+                </button>
+
+                <a href="courses.html"
+                   class="btn btn-primary">
+
+                    Get Started
+
+                </a>
+
+                <button type="button"
+                        class="menu-toggle"
+                        id="menuToggle"
+                        aria-label="Toggle navigation menu"
+                        aria-controls="navLinks"
+                        aria-expanded="false">
+
+                    <i class="fa-solid fa-bars"></i>
+
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- Main Content -->
+
+    <main>
+
+        <!-- Dynamic Course Details -->
+
+        <div id="courseDetailsContainer">
+
+            <!-- Course Banner -->
+
+            <section class="page-banner course-details-banner">
+
+                <div class="container">
+
+                    <div class="breadcrumb">
+
+                        <a href="index.html">Home</a>
+
+                        <i class="fa-solid fa-chevron-right"></i>
+
+                        <a href="courses.html">Courses</a>
+
+                        <i class="fa-solid fa-chevron-right"></i>
+
+                        <span id="breadcrumbCourse">
+                            Course Details
+                        </span>
+
+                    </div>
+
+                    <span class="course-details-category"
+                          id="courseCategory">
+
+                        Course Category
+
+                    </span>
+
+                    <h1 id="courseTitle">
+
+                        Course Title
+
+                    </h1>
+
+                    <p id="courseDescription">
+
+                        Course description will appear here.
+
+                    </p>
+
+                    <div class="course-details-meta">
+
+                        <span>
+
+                            <i class="fa-regular fa-clock"></i>
+
+                            <span id="courseDuration">
+                                0 Hours
+                            </span>
+
+                        </span>
+
+                        <span>
+
+                            <i class="fa-solid fa-signal"></i>
+
+                            <span id="courseLevel">
+                                Level
+                            </span>
+
+                        </span>
+
+                        <span>
+
+                            <i class="fa-solid fa-book-open"></i>
+
+                            <span id="courseModules">
+                                0 Modules
+                            </span>
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Course Information Section -->
+
+            <section class="course-details-section section-padding">
+
+                <div class="container course-details-grid">
+
+                    <!-- Left Content -->
+
+                    <div class="course-details-content">
+
+                        <!-- Course Overview -->
+
+                        <div class="course-info-card">
+
+                            <h2>
+
+                                <i class="fa-solid fa-circle-info"></i>
+
+                                Course Overview
+
+                            </h2>
+
+                            <p id="courseOverview">
+
+                                Course overview will appear here.
+
+                            </p>
+
+                        </div>
+
+
+                        <!-- Course Curriculum -->
+
+                        <div class="course-info-card">
+
+                            <h2>
+
+                                <i class="fa-solid fa-list-check"></i>
+
+                                Course Curriculum
+
+                            </h2>
+
+                            <p class="curriculum-description">
+
+                                Explore the topics covered in this course.
+
+                            </p>
+
+                            <!-- Course Learning Progress -->
+
+                            <div class="learning-progress" id="learningProgress" hidden>
+
+                                <div class="progress-heading">
+                                    <span>Your Learning Progress</span>
+                                    <strong id="learningProgressPercentage">0%</strong>
+                                </div>
+
+                                <div class="progress-track"
+                                     id="learningProgressTrack"
+                                     role="progressbar"
+                                     aria-label="Course learning progress"
+                                     aria-valuemin="0"
+                                     aria-valuemax="100"
+                                     aria-valuenow="0">
+
+                                    <div class="progress-fill"
+                                         id="learningProgressFill"
+                                         style="width: 0%">
+                                    </div>
+
+                                </div>
+
+                                <span class="progress-modules" id="learningProgressModules">
+                                    0 of 0 modules completed
+                                </span>
+
+                            </div>
+
+                            <div class="curriculum-list"
+                                 id="curriculumList">
+
+                                <!-- Dynamic Curriculum Items -->
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Right Enrollment Sidebar -->
+
+                    <aside class="course-enrollment-card">
+
+                        <div class="course-preview"
+                             id="coursePreview">
+
+                            <i id="courseIcon"
+                               class="fa-solid fa-book-open"></i>
+
+                            <span id="previewTitle">
+
+                                Course Title
+
+                            </span>
+
+                        </div>
+
+                        <div class="enrollment-content">
+
+                            <span class="enrollment-price"
+                                  id="coursePrice">
+
+                                Free
+
+                            </span>
+
+                            <p class="enrollment-subtitle">
+
+                                Start learning at your own pace.
+
+                            </p>
+
+                            <button type="button"
+                                    class="btn btn-primary enroll-btn"
+                                    id="enrollBtn"
+                                    disabled>
+
+                                <i class="fa-solid fa-graduation-cap"></i>
+
+                                Enroll Now
+
+                            </button>
+
+                            <p class="enrollment-message"
+                               id="enrollmentMessage"
+                               aria-live="polite"
+                               hidden>
+
+                            </p>
+
+                            <h3>This course includes:</h3>
+
+                            <ul class="enrollment-benefits">
+
+                                <li>
+
+                                    <i class="fa-solid fa-check-circle"></i>
+
+                                    Self-paced learning
+
+                                </li>
+
+                                <li>
+
+                                    <i class="fa-solid fa-check-circle"></i>
+
+                                    Lifetime access
+
+                                </li>
+
+                                <li>
+
+                                    <i class="fa-solid fa-check-circle"></i>
+
+                                    Structured curriculum
+
+                                </li>
+
+                                <li>
+
+                                    <i class="fa-solid fa-check-circle"></i>
+
+                                    Progress tracking
+
+                                </li>
+
+                                <li>
+
+                                    <i class="fa-solid fa-check-circle"></i>
+
+                                    Access on any device
+
+                                </li>
+
+                            </ul>
+
+                        </div>
+
+                    </aside>
+
+                </div>
+
+            </section>
+
+        </div>
+
+
+        <!-- Invalid Course State -->
+
+        <section class="section-padding"
+                 id="courseNotFound"
+                 hidden>
+
+            <div class="container">
+
+                <div class="empty-state">
+
+                    <i class="fa-solid fa-book-open"></i>
+
+                    <h3>Course Not Found</h3>
+
+                    <p>
+
+                        The course you are looking for does not exist.
+
+                    </p>
+
+                    <div class="section-action">
+
+                        <a href="courses.html"
+                           class="btn btn-primary">
+
+                            <i class="fa-solid fa-arrow-left"></i>
+
+                            Back to Courses
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Reusable Footer -->
+
+    <div id="footerContainer"></div>
+
+
+    <!-- JavaScript Files -->
+
+    <script src="js/courses-data.js"></script>
+
+    <script src="js/components.js"></script>
+
+    <script src="js/main.js"></script>
+
+    <script src="js/course-details.js"></script>
+
+</body>
+
+</html>

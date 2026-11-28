@@ -1,0 +1,272 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Explore free educational courses on EduLearn.">
+
+    <title>Courses | EduLearn</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+
+    <header class="header">
+
+        <nav class="navbar container">
+
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-graduation-cap"></i>
+                Edu<span>Learn</span>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+
+                <li><a href="index.html">Home</a></li>
+
+                <li>
+                    <a href="courses.html" class="active" aria-current="page">
+                        Courses
+                    </a>
+                </li>
+
+                <li><a href="dashboard.html">Dashboard</a></li>
+
+                <li><a href="about.html">About</a></li>
+
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+            <div class="nav-actions">
+
+                <button class="theme-toggle" id="themeToggle"
+                        aria-label="Switch color theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+
+                <a href="courses.html" class="btn btn-primary">
+                    Get Started
+                </a>
+
+                <button class="menu-toggle" id="menuToggle"
+                        aria-label="Toggle navigation"
+                        aria-controls="navLinks"
+                        aria-expanded="false">
+
+                    <i class="fa-solid fa-bars"></i>
+
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- Page Banner -->
+
+        <section class="page-banner">
+
+            <div class="container">
+
+                <div class="breadcrumb">
+
+                    <a href="index.html">Home</a>
+
+                    <i class="fa-solid fa-chevron-right"></i>
+
+                    <span>Courses</span>
+
+                </div>
+
+                <h1>Explore Our Courses</h1>
+
+                <p>
+                    Discover new skills, explore exciting subjects
+                    and start your learning journey today.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- Course Catalog -->
+
+        <section class="course-catalog section-padding">
+
+            <div class="container">
+
+                <div class="catalog-heading">
+
+                    <div>
+
+                        <h2>All Courses</h2>
+
+                        <p>
+                            Find the right course for your learning goals.
+                        </p>
+
+                    </div>
+
+                    <span id="courseCount" class="course-count"
+                          aria-live="polite">
+                        Showing 0 courses
+                    </span>
+
+                </div>
+
+
+<!-- Search and Filter Controls -->
+
+<div class="filter-panel">
+
+    <!-- Search Bar -->
+
+    <div class="search-box">
+
+        <i class="fa-solid fa-magnifying-glass"></i>
+
+        <input
+            type="search"
+            id="searchInput"
+            placeholder="Search courses..."
+            aria-label="Search courses">
+
+    </div>
+
+    <div class="filter-controls">
+
+        <!-- Category Filter -->
+
+        <div class="filter-group">
+
+            <label for="categoryFilter">Category</label>
+
+            <select id="categoryFilter">
+
+                <option value="all">All Categories</option>
+
+            </select>
+
+        </div>
+
+        <!-- Difficulty Filter -->
+
+        <div class="filter-group">
+
+            <label for="levelFilter">Difficulty</label>
+
+            <select id="levelFilter">
+
+                <option value="all">All Levels</option>
+
+                <option value="Beginner">Beginner</option>
+
+                <option value="Intermediate">Intermediate</option>
+
+                <option value="Advanced">Advanced</option>
+
+            </select>
+
+        </div>
+
+        <!-- Sorting -->
+
+        <div class="filter-group">
+
+            <label for="sortFilter">Sort By</label>
+
+            <select id="sortFilter">
+
+                <option value="default">Default</option>
+
+                <option value="name-asc">Name A-Z</option>
+
+                <option value="name-desc">Name Z-A</option>
+
+                <option value="duration-asc">Shortest Duration</option>
+
+                <option value="duration-desc">Longest Duration</option>
+
+            </select>
+
+        </div>
+
+        <!-- Reset Button -->
+
+        <button type="button"
+                id="resetFilters"
+                class="btn btn-outline reset-btn">
+
+            <i class="fa-solid fa-rotate-left"></i>
+
+            Reset Filters
+
+        </button>
+
+    </div>
+
+</div>
+
+                <!-- Dynamic Course Cards -->
+
+                <div class="courses-grid" id="coursesGrid">
+
+                    <!-- JavaScript will generate course cards here -->
+
+                </div>
+
+                <!-- Empty State -->
+
+                <div class="empty-state" id="emptyState" hidden>
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    <h3>No Courses Found</h3>
+
+                    <p>
+                        Try searching for a different course.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <div id="footerContainer"></div>
+
+    <!-- JavaScript Files -->
+
+    <script src="js/courses-data.js"></script>
+    <script src="js/components.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/courses.js"></script>
+
+</body>
+
+</html>
