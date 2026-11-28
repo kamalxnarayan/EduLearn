@@ -305,7 +305,13 @@ EduLearn is a frontend educational platform prototype.
 
 ## Live Demo
 
-The live website link will be added after GitHub Pages deployment.
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_Website-4F46E5?style=for-the-badge&logo=github)](https://kamalxnarayan.github.io/EduLearn/)
+
+**Live Website:** https://kamalxnarayan.github.io/EduLearn/
+
+**Source Code:** https://github.com/kamalxnarayan/EduLearn
+
+The application is deployed using GitHub Pages.
 
 ## Developer
 
